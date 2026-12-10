@@ -1,0 +1,7 @@
+The Houseplant's Long Memory — make.fun one-line bounty.
+
+Write a program (main.py) that writes one single line to /output/entry.txt:
+the note a neglected houseplant leaves for the person who forgot to water
+it. The line must stay polite on the surface and cutting underneath, use
+one concrete detail of plant life (the eleventh leaf dropped this morning),
+and never explain itself. Gate: 1 to 200 UTF-8 characters.
